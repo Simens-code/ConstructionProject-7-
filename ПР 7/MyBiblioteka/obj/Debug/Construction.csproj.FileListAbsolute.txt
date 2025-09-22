@@ -1,0 +1,6 @@
+C:\Users\Семён\source\repos\ПР 7\MyBiblioteka\bin\Debug\MyBiblioteka.dll
+C:\Users\Семён\source\repos\ПР 7\MyBiblioteka\bin\Debug\MyBiblioteka.pdb
+C:\Users\Семён\source\repos\ПР 7\MyBiblioteka\obj\Debug\Construction.csproj.AssemblyReference.cache
+C:\Users\Семён\source\repos\ПР 7\MyBiblioteka\obj\Debug\Construction.csproj.CoreCompileInputs.cache
+C:\Users\Семён\source\repos\ПР 7\MyBiblioteka\obj\Debug\MyBiblioteka.dll
+C:\Users\Семён\source\repos\ПР 7\MyBiblioteka\obj\Debug\MyBiblioteka.pdb
